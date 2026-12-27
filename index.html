@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>LIBAAS — Pehno. Jamcho. Chalo.</title>
-<link rel="preload" as="image" href="assets/img1.webp">
+<link rel="preload" as="image" href="__IMG0__">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -406,11 +406,11 @@ footer.site p{opacity:.82;max-width:30rem;margin:1.1rem auto 1.9rem;line-height:
     <div class="hero-shadow" id="heroShadow"></div>
     <div class="hero-shirt3d" id="heroShirt3d"><div class="hs" id="heroShirt"></div></div>
     <div class="hero-macro" id="heroMacro">
-      <figure><img loading="eager" src="assets/img2.webp" alt="Macro close-up of a LIBAAS shirt collar and buttons"></figure>
+      <figure><img loading="eager" src="__IMG1__" alt="Macro close-up of a LIBAAS shirt collar and buttons"></figure>
       <figcaption>Collar aur button — qareeb se</figcaption>
     </div>
     <div class="hero-model" id="heroModel">
-      <img loading="eager" id="heroModelImg" src="assets/img3.webp" alt="Model wearing a complete Safaid Classic LIBAAS shirt">
+      <img loading="eager" id="heroModelImg" src="__IMG2__" alt="Model wearing a complete Safaid Classic LIBAAS shirt">
     </div>
     <div class="hero-finale" id="heroFinale" hidden>
       <div class="eyebrow">LIBAAS — Mehroon Edition</div>
@@ -477,7 +477,7 @@ footer.site p{opacity:.82;max-width:30rem;margin:1.1rem auto 1.9rem;line-height:
     <div class="studio-stage" id="studioStage">
       <div class="studio-tag">Drag to tilt</div>
       <div class="studio-word" id="studioWord">Safaid</div>
-      <div class="studio-shirt" id="studioShirt"><img loading="eager" id="studioImg" src="assets/img4.webp" alt="Your customised LIBAAS shirt, complete on its hanger"></div>
+      <div class="studio-shirt" id="studioShirt"><img loading="eager" id="studioImg" src="__IMG0__" alt="Your customised LIBAAS shirt, complete on its hanger"></div>
     </div>
     <div class="ctrl">
       <div class="eyebrow">Apni shirt, apni marzi</div>
@@ -495,8 +495,8 @@ footer.site p{opacity:.82;max-width:30rem;margin:1.1rem auto 1.9rem;line-height:
       </div>
       <div class="studio-name" id="studioName">Safaid Classic — Cotton, Classic collar</div>
       <div class="closeups">
-        <figure><img loading="eager" id="fabricClose" src="assets/img5.webp" alt="Close-up of the chosen shirt fabric"><figcaption id="fabricCloseCap">Fine cotton weave — qareeb se</figcaption></figure>
-        <figure><img loading="eager" id="collarClose" src="assets/img6.webp" alt="Close-up of the chosen collar style"><figcaption id="collarCloseCap">Classic collar</figcaption></figure>
+        <figure><img loading="eager" id="fabricClose" src="__IMG3__" alt="Close-up of the chosen shirt fabric"><figcaption id="fabricCloseCap">Fine cotton weave — qareeb se</figcaption></figure>
+        <figure><img loading="eager" id="collarClose" src="__IMG4__" alt="Close-up of the chosen collar style"><figcaption id="collarCloseCap">Classic collar</figcaption></figure>
       </div>
       <button class="btn" id="studioAdd">Add my shirt to cart</button>
     </div>
@@ -560,22 +560,22 @@ const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* ================= data — every shirt complete & intact ================= */
 const RACK=[
- {name:"Safaid Classic",img:"assets/img7.webp",fabric:"Cotton Poplin",cat:"Formal",price:4499,bg:"#5c1a24"},
- {name:"Raat Black",img:"assets/img8.webp",fabric:"Cotton Twill",cat:"Formal",price:4799,bg:"#f1e2d0"},
- {name:"Zaitoon Olive",img:"assets/img9.webp",fabric:"Khaddar",cat:"Casual",price:4299,bg:"#f1e2d0"},
- {name:"Mehroon",img:"assets/img10.webp",fabric:"Cotton Satin",cat:"Formal",price:4999,bg:"#f1e2d0"},
- {name:"Aasman Sky",img:"assets/img11.webp",fabric:"Linen Blend",cat:"Linen",price:4199,bg:"#5c1a24"},
- {name:"Neel Navy",img:"assets/img12.webp",fabric:"Cotton Poplin",cat:"Formal",price:4699,bg:"#f1e2d0"},
- {name:"Ret Sand",img:"assets/img13.webp",fabric:"Pure Linen",cat:"Linen",price:3999,bg:"#5c1a24"},
- {name:"Dhara Stripe",img:"assets/img14.webp",fabric:"Cotton Oxford",cat:"Casual",price:4399,bg:"#5c1a24"},
+ {name:"Safaid Classic",img:"__IMG0__",fabric:"Cotton Poplin",cat:"Formal",price:4499,bg:"#5c1a24"},
+ {name:"Raat Black",img:"__IMG5__",fabric:"Cotton Twill",cat:"Formal",price:4799,bg:"#f1e2d0"},
+ {name:"Zaitoon Olive",img:"__IMG6__",fabric:"Khaddar",cat:"Casual",price:4299,bg:"#f1e2d0"},
+ {name:"Mehroon",img:"__IMG7__",fabric:"Cotton Satin",cat:"Formal",price:4999,bg:"#f1e2d0"},
+ {name:"Aasman Sky",img:"__IMG8__",fabric:"Linen Blend",cat:"Linen",price:4199,bg:"#5c1a24"},
+ {name:"Neel Navy",img:"__IMG9__",fabric:"Cotton Poplin",cat:"Formal",price:4699,bg:"#f1e2d0"},
+ {name:"Ret Sand",img:"__IMG10__",fabric:"Pure Linen",cat:"Linen",price:3999,bg:"#5c1a24"},
+ {name:"Dhara Stripe",img:"__IMG11__",fabric:"Cotton Oxford",cat:"Casual",price:4399,bg:"#5c1a24"},
 ];
 const COLLECTION=[
  ...RACK,
- {name:"Haveli Kurta",img:"assets/img15.webp",fabric:"Embroidered Khaddar",cat:"Kurta",price:6499,bg:"#5c1a24",cover:true},
- {name:"Ajrak Check",img:"assets/img16.webp",fabric:"Cotton Check",cat:"Casual",price:4599,bg:"#f1e2d0"},
- {name:"Bagh Check",img:"assets/img17.webp",fabric:"Cotton Check",cat:"Casual",price:4499,bg:"#f1e2d0"},
- {name:"Sage Linen",img:"assets/img18.webp",fabric:"Pure Linen",cat:"Linen",price:4099,bg:"#5c1a24"},
- {name:"Safaid Kurta Shirt",img:"assets/img19.webp",fabric:"Khaddar · Mandarin",cat:"Kurta",price:4799,bg:"#5c1a24"},
+ {name:"Haveli Kurta",img:"__IMG12__",fabric:"Embroidered Khaddar",cat:"Kurta",price:6499,bg:"#5c1a24",cover:true},
+ {name:"Ajrak Check",img:"__IMG13__",fabric:"Cotton Check",cat:"Casual",price:4599,bg:"#f1e2d0"},
+ {name:"Bagh Check",img:"__IMG14__",fabric:"Cotton Check",cat:"Casual",price:4499,bg:"#f1e2d0"},
+ {name:"Sage Linen",img:"__IMG15__",fabric:"Pure Linen",cat:"Linen",price:4099,bg:"#5c1a24"},
+ {name:"Safaid Kurta Shirt",img:"__IMG16__",fabric:"Khaddar · Mandarin",cat:"Kurta",price:4799,bg:"#5c1a24"},
 ];
 
 /* ================= cart ================= */
@@ -786,10 +786,10 @@ rackStage.addEventListener("pointercancel",rackEnd);
 
 /* ================= lookbook journey ================= */
 const PANELS=[
- {word:"Formal",bg:"linear-gradient(150deg,#7d1a2c,#3d0a13)",fg:"#f7efe2",img:"assets/img20.webp",photo:true,name:"Safaid Classic",ds:"Daftar ki shaan",price:4499,fabric:"Cotton Poplin",shirt:"assets/img21.webp",bg2:"#5c1a24"},
- {word:"Casual",bg:"linear-gradient(150deg,#f7efe2,#efe0cb)",fg:"#341016",img:"assets/img22.webp",name:"Dhara Stripe",ds:"Weekend wala mood",price:4399,fabric:"Cotton Oxford",bg2:"#5c1a24"},
- {word:"Kurta",bg:"linear-gradient(150deg,#57101d,#2a070e)",fg:"#f7efe2",img:"assets/img23.webp",photo:true,cover:true,name:"Haveli Kurta",ds:"Mehfil ka badshah",price:6499,fabric:"Embroidered Khaddar",bg2:"#5c1a24"},
- {word:"Linen",bg:"linear-gradient(150deg,#8c2a3c,#4a0e1a)",fg:"#f7efe2",img:"assets/img24.webp",photo:true,name:"Raat Black",ds:"Raat wali mehfil",price:4799,fabric:"Cotton Twill",shirt:"assets/img25.webp",bg2:"#f1e2d0"},
+ {word:"Formal",bg:"linear-gradient(150deg,#7d1a2c,#3d0a13)",fg:"#f7efe2",img:"__IMG2__",photo:true,name:"Safaid Classic",ds:"Daftar ki shaan",price:4499,fabric:"Cotton Poplin",shirt:"__IMG0__",bg2:"#5c1a24"},
+ {word:"Casual",bg:"linear-gradient(150deg,#f7efe2,#efe0cb)",fg:"#341016",img:"__IMG11__",name:"Dhara Stripe",ds:"Weekend wala mood",price:4399,fabric:"Cotton Oxford",bg2:"#5c1a24"},
+ {word:"Kurta",bg:"linear-gradient(150deg,#57101d,#2a070e)",fg:"#f7efe2",img:"__IMG12__",photo:true,cover:true,name:"Haveli Kurta",ds:"Mehfil ka badshah",price:6499,fabric:"Embroidered Khaddar",bg2:"#5c1a24"},
+ {word:"Linen",bg:"linear-gradient(150deg,#8c2a3c,#4a0e1a)",fg:"#f7efe2",img:"__IMG17__",photo:true,name:"Raat Black",ds:"Raat wali mehfil",price:4799,fabric:"Cotton Twill",shirt:"__IMG5__",bg2:"#f1e2d0"},
 ];
 $("#journeyTrack").innerHTML=PANELS.map((p,i)=>`
   <div class="panel" style="background:${p.bg};color:${p.fg}">
@@ -824,14 +824,14 @@ addEventListener("pointerup",()=>jDrag=null);
 
 /* ================= atelier studio ================= */
 const COLORS=[
- {id:"white",label:"Safaid",img:"assets/img26.webp",sw:"#f6f1e6",stage:"#5c1a24",ink:"#f7efe2"},
- {id:"black",label:"Raat",img:"assets/img27.webp",sw:"#26262a",stage:"#efe0cb",ink:"#341016"},
- {id:"olive",label:"Zaitoon",img:"assets/img28.webp",sw:"#4c5430",stage:"#6e1423",ink:"#f7efe2"},
- {id:"maroon",label:"Mehroon",img:"assets/img29.webp",sw:"#6e1423",stage:"#efe0cb",ink:"#341016"},
- {id:"sky",label:"Aasman",img:"assets/img30.webp",sw:"#5b84b4",stage:"#57101d",ink:"#f7efe2"},
+ {id:"white",label:"Safaid",img:"__IMG0__",sw:"#f6f1e6",stage:"#5c1a24",ink:"#f7efe2"},
+ {id:"black",label:"Raat",img:"__IMG5__",sw:"#26262a",stage:"#efe0cb",ink:"#341016"},
+ {id:"olive",label:"Zaitoon",img:"__IMG6__",sw:"#4c5430",stage:"#6e1423",ink:"#f7efe2"},
+ {id:"maroon",label:"Mehroon",img:"__IMG7__",sw:"#6e1423",stage:"#efe0cb",ink:"#341016"},
+ {id:"sky",label:"Aasman",img:"__IMG8__",sw:"#5b84b4",stage:"#57101d",ink:"#f7efe2"},
 ];
-const FABRICS=[{label:"Cotton",add:0,img:"assets/img31.webp",note:"Fine cotton weave — qareeb se"},{label:"Linen",add:300,img:"assets/img32.webp",note:"Natural linen texture — qareeb se"},{label:"Khaddar",add:200,img:"assets/img33.webp",note:"Khaddar ki bunai — qareeb se"}];
-const COLLARS=[{label:"Classic",add:0,img:"assets/img34.webp",note:"Classic collar"},{label:"Mandarin",add:150,img:"assets/img35.webp",note:"Mandarin band collar"},{label:"Button-down",add:100,img:"assets/img36.webp",note:"Button-down collar"}];
+const FABRICS=[{label:"Cotton",add:0,img:"__IMG3__",note:"Fine cotton weave — qareeb se"},{label:"Linen",add:300,img:"__IMG18__",note:"Natural linen texture — qareeb se"},{label:"Khaddar",add:200,img:"__IMG19__",note:"Khaddar ki bunai — qareeb se"}];
+const COLLARS=[{label:"Classic",add:0,img:"__IMG4__",note:"Classic collar"},{label:"Mandarin",add:150,img:"__IMG20__",note:"Mandarin band collar"},{label:"Button-down",add:100,img:"__IMG21__",note:"Button-down collar"}];
 let stColor=COLORS[0], stFabric=FABRICS[0], stCollar=COLLARS[0];
 const studioSize=sizePicker($("#studioSizes"),"M");
 $("#swatches").innerHTML=COLORS.map((c,i)=>
@@ -923,13 +923,13 @@ if(matchMedia("(pointer: fine)").matches&&!reduced){
 
 /* ================= filmstrip gallery ================= */
 const GAL=[
- {img:"assets/img37.webp",cap:"Daftar, magar style ke saath"},
- {img:"assets/img38.webp",cap:"Haveli ki shaam"},
- {img:"assets/img39.webp",cap:"Raat wali mehfil"},
- {img:"assets/img40.webp",cap:"Mehroon",shirt:true,bg:"#f1e2d0"},
- {img:"assets/img41.webp",cap:"Kapra qareeb se"},
- {img:"assets/img42.webp",cap:"Zaitoon Khaddar",shirt:true,bg:"#5c1a24"},
- {img:"assets/img43.webp",cap:"Aasman Linen",shirt:true,bg:"#f1e2d0"},
+ {img:"__IMG2__",cap:"Daftar, magar style ke saath"},
+ {img:"__IMG12__",cap:"Haveli ki shaam"},
+ {img:"__IMG17__",cap:"Raat wali mehfil"},
+ {img:"__IMG7__",cap:"Mehroon",shirt:true,bg:"#f1e2d0"},
+ {img:"__IMG1__",cap:"Kapra qareeb se"},
+ {img:"__IMG6__",cap:"Zaitoon Khaddar",shirt:true,bg:"#5c1a24"},
+ {img:"__IMG8__",cap:"Aasman Linen",shirt:true,bg:"#f1e2d0"},
 ];
 $("#galTrack").innerHTML=GAL.map(g=>g.shirt
   ?`<div class="gal-item shirt-panel" style="background:${g.bg}"><img loading="eager" src="${g.img}" alt="${g.cap} shirt, complete on its hanger"><div class="cap" style="color:${g.bg==="#5c1a24"?"#f7efe2":"#341016"};text-shadow:none">${g.cap}</div></div>`
@@ -996,5 +996,5 @@ $$("img").forEach(ensureImg);
 [...RACK,...COLLECTION].forEach(p=>{const i=new Image();i.src=p.img;if(i.decode)i.decode().catch(()=>{});});
 COLORS.forEach(c=>{const i=new Image();i.src=c.img;if(i.decode)i.decode().catch(()=>{});});
 </script>
-</body>
+<script src="imgs0.js"></script><script src="imgs1.js"></script><script src="imgs2.js"></script><script>(function(){function fix(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';var m=s.match(/__IMG(\d+)__/);if(m&&window.__IMGS[m[1]])im.src=window.__IMGS[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var st=el.getAttribute('style');if(st&&st.indexOf('__IMG')>-1){el.setAttribute('style',st.replace(/__IMG(\d+)__/g,function(_,n){return window.__IMGS[n]||'';}));}});}document.addEventListener('DOMContentLoaded',fix);setInterval(fix,800);})();</script></body>
 </html>
